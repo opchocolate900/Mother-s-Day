@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffdb8d"/><stop offset="1" stop-color="#e9a64c"/></linearGradient></defs>
+<rect width="700" height="500" rx="36" fill="#fff6e9"/>
+<ellipse cx="350" cy="410" rx="210" ry="22" fill="#e8cda7" opacity=".5"/>
+<rect x="180" y="220" width="340" height="175" rx="18" fill="url(#g)"/>
+<rect x="160" y="185" width="380" height="55" rx="14" fill="#edb65f"/>
+<path d="M350 185v210" stroke="#fff4d5" stroke-width="34"/>
+<path d="M350 190c-170-20-135-150-45-115 40 15 45 115 45 115zm0 0c170-20 135-150 45-115-40 15-45 115-45 115z" fill="#e77ca3"/>
+<g fill="#e77ca3"><path d="M90 130c-25-35-65 0 0 48 65-48 25-83 0-48z"/><path d="M590 115c-25-35-65 0 0 48 65-48 25-83 0-48z"/></g>
+<g fill="#c77c91" font-family="sans-serif" font-size="38" text-anchor="middle"><text x="350" y="460">با عشق، برای مادر</text></g>
+</svg>
